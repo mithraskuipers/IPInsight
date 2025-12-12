@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "IP Insight",
+  "version": "1.0",
+  "description": "Shows your public IP and location info",
+  "permissions": ["geolocation"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
